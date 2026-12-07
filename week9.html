@@ -3,45 +3,77 @@
    <head>
        <meta charset="UTF-8" />
        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      
        <title>Week 9 Portfolio</title>
-     
        <link rel="stylesheet" href="style.css" />
 
+       <style>
+          .paper{max-width:850px;margin:5vh auto;padding:30px;background:#fffdf9;border:1px solid #999;box-shadow:7px 7px 0 #222}
+          .paper h1{font-size:36px}
+          .paper a{color:#111}
+          .paper section{margin-top:30px}
+          .paper p{line-height:1.6}
+       </style>
+      
    </head>
 
-
    <body>
-
-     <main class="paper">
+      <main class="paper">
        
        <a href="index.html">Back to homepage</a>
 
-       <h1 id="title">Weekly portfolio</h1>
-
-       <p>blah blah blah</p>
-
-       <section>   
-         <h2>Overview</h2>
-         <p>blah blah blah</p>
-       </section>
+       <h1 id="title">Week 9</h1>
+       <p>Extracting and Analysing Audio Features</p>
 
        <section>   
-         <h2>Methods and Tools</h2>
-         <p>blah blah blah</p>
-       </section>
+         <h2>Frankie Valli</h2>
 
-       <section>   
-         <h2>Results</h2>
-         <p>blah blah blah</p>
-       </section>
+         <h3>Histograms</h3>
+         <img src="FrankieValli_MFCC_Feature0.png" style="width:750px; height:auto;">
+         <img src="FrankieValli_MFCC_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="FrankieValli_MFCC.csv">MFCC Raw Data</a></p>
 
-       <section>   
-         <h2>Reflection</h2>
-         <p>blah blah blah</p>
+         <h3>Chroma Histograms</h3>
+         <img src="FrankieValli_Chroma_Feature0.png" style="width:750px; height:auto;">
+         <img src="FrankieValli_Chroma_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="FrankieValli_Chroma.csv">Chroma Raw Data</a></p>
        </section>
        
-     </main>
+       <section>   
+         <h2>Lauryn Hill</h2>
+
+         <h3>MFCC Histograms</h3>
+         <img src="LaurynHill_MFCC_Feature0.png" style="width:750px; height:auto;">
+         <img src="LaurynHill_MFCC_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="LaurynHill_MFCC.csv">MFCC Raw Data</a></p>
+
+         <h3>Chroma Histograms</h3>
+         <img src="LaurynHill_Chroma_Feature0.png" style="width:750px; height:auto;">
+         <img src="LaurynHill_Chroma_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="LaurynHill_Chroma.csv">Chroma Raw Data</a></p>
+       </section>
        
+       <section>   
+         <h2>Muse</h2>
+
+         <h3>MFCC Histograms</h3>
+         <img src="Muse_MFCC_Feature0.png" style="width:750px; height:auto;">
+         <img src="Muse_MFCC_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="Muse_MFCC.csv">MFCC Raw Data</a></p>
+
+         <h3>Chroma Histograms</h3>
+         <img src="Muse_Chroma_Feature0.png" style="width:750px; height:auto;">
+         <img src="Muse_Chroma_Histograms.png" style="width:750px; height:auto;">
+         <p><a href="Muse_Chroma.csv">Chroma Raw Data</a></p>
+       </section>
+
+       <section> 
+         <h2>MFCC Comparison and Reflections</h2>
+         <p>Before generating the histograms I expected Muse's version to show the most noticably different results because of its heavier rock sound. Although the musical style is clearly different between Frankie Valli and Lauryn Hill's recoridngs, I expected their results to slightly similar due to Hill's softer approach to instrumentation and vocal delivery.</p>
+         <p>When comparing feature 0, Frankie Valli's values are largely concentrated between -5 and -3, whilst Lauryn hill's histogram has a peak around -6. Muse's histogram has two distinct peaks at around -5 and -2. I found this suprising by how similar some of the higher MFCC features appeared across teh three recordings.</p>
+         <p>Visually, I found the histograms much easier to compare than the spectograms from Week 8. Even without fully understanding what each individual componnent represented, knowing that the same feature was being analysed across all three recordings made it easier ti identify differences. I think this could be a strength when comparing different interpretations of the same song.</p>
+         <p>Understanding what is being represented was more complicated in the graphs. The histograms show how frequently values occur but don't show where they appear. Differences in recording length and histogram bin widths also make comparing frequencies more difficlut because taller bars may be a result of more data points or wider groupings of values. I think the histograms work well for identyfing differences between recordings, but further analysis and listening would be needed to understand what is causing them. </p>
+       </section>
+
+     </main>  
    </body>
 </html>
